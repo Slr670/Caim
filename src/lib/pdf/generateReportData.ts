@@ -93,6 +93,7 @@ export function generateMonthlyReportData(options: GenerateReportOptions = {}): 
       replacedNew += 1
     } else if (
       outcome === "unrepairable" ||
+      res.includes("ไม่สามารถซ่อมได้") ||
       res.includes("ซ่อมไม่ได้") ||
       res.includes("จำหน่ายซาก") ||
       res.includes("unrepairable") ||
@@ -462,6 +463,7 @@ export function generateExecutiveSummaryData(options: GenerateReportOptions = {}
       replacedNew += 1
     } else if (
       outcome === "unrepairable" ||
+      res.includes("ไม่สามารถซ่อมได้") ||
       res.includes("ซ่อมไม่ได้") ||
       res.includes("จำหน่ายซาก") ||
       res.includes("unrepairable") ||

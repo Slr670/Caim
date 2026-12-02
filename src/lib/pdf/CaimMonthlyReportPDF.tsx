@@ -988,7 +988,7 @@ export function CaimMonthlyReportPDF({ data }: CaimMonthlyReportPDFProps) {
 
             <View style={styles.progressItem}>
               <View style={styles.progressHeader}>
-                <Text style={styles.progressLabel}>3. ซ่อมไม่ได้ / จำหน่ายซาก (Unrepairable)</Text>
+                <Text style={styles.progressLabel}>3. ไม่สามารถซ่อมได้ (Unrepairable)</Text>
                 <Text style={styles.progressValue}>
                   {repairOutcomes.unrepairable} เคส ({repairOutcomes.unrepairablePct}%)
                 </Text>
